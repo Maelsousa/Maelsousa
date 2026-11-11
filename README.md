@@ -21,6 +21,24 @@ Atualmente busco oportunidades como **Data Analyst / BI**.
 
 ## ⭐ Projetos em Destaque
 
+### ⛽ Preços de Combustíveis no Brasil: ETL incremental + Dashboard (Qlik Cloud)
+
+Pipeline com **1,2 milhão de preços** da ANP: carga **incremental** (FULL na 1ª carga, depois só o semestre atual), modelo estrela, padronização de CNPJ, tratamento de outliers e **validação independente em Python**.
+🔗 https://github.com/Maelsousa/qlik-etl-precos-combustiveis-anp
+
+<a href="https://github.com/Maelsousa/qlik-etl-precos-combustiveis-anp"><img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-precos-combustiveis-anp/main/img/01-visao-geral.jpg" width="720" alt="Dashboard de preços de combustíveis"/></a>
+
+---
+
+### 🦜 Apreensão de Espécimes da Fauna e Flora: ETL + Dashboard (Qlik Cloud)
+
+ETL em camadas sobre dados abertos do **IBAMA** (38 mil registros): limpeza de textos livres, modelo estrela, reconciliação com a fonte e painel com conclusões automáticas.
+🔗 https://github.com/Maelsousa/qlik-etl-ibama-especimes
+
+<a href="https://github.com/Maelsousa/qlik-etl-ibama-especimes"><img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-ibama-especimes/main/img/01-visao-geral.jpg" width="720" alt="Dashboard de espécimes apreendidos"/></a>
+
+---
+
 ### 📊 Cohort Activation Analysis
 
 Análise de ativação de clientes por safra (cohort), identificando o tempo até a primeira compra.
