@@ -20,11 +20,11 @@
 
 Sou **Analista de Dados** com foco em transformar dados brutos em **insights que movem o negócio**.
 
-- 🏗️ Construo **pipelines ETL** (inclusive incrementais) e **modelos estrela**
-- 📊 Desenvolvo **dashboards** em **Qlik Cloud** e **Power BI** com KPIs claros
-- 🧮 Escrevo **SQL analítico** para cohort, churn, crescimento e inadimplência
-- ✅ Valido meus números contra a fonte antes de entregar
-- 🎯 Busco oportunidades como **Data Analyst / BI**
+- Construo **pipelines ETL** (inclusive incrementais) e **modelos estrela**
+- Desenvolvo **dashboards** em **Qlik Cloud** e **Power BI** com KPIs claros
+- Escrevo **SQL analítico** para cohort, churn, crescimento e inadimplência
+- Valido meus números contra a fonte antes de entregar
+- Busco oportunidades como **Data Analyst / BI**
 
 <br clear="right"/>
 
@@ -58,7 +58,7 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
       <a href="https://github.com/Maelsousa/qlik-etl-precos-combustiveis-anp">
         <img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-precos-combustiveis-anp/main/img/01-visao-geral.jpg" width="100%" alt="Preços de combustíveis"/>
       </a>
-      <h3>⛽ Preços de Combustíveis no Brasil</h3>
+      <h3>Preços de Combustíveis no Brasil</h3>
       <p>ETL <b>incremental</b> com <b>1,2 milhão</b> de preços da ANP, modelo estrela, tratamento de outliers e validação independente em Python.</p>
       <img src="https://img.shields.io/badge/Qlik%20Cloud-009848?style=flat-square&logo=qlik&logoColor=white"/>
       <img src="https://img.shields.io/badge/ETL%20incremental-FF6F00?style=flat-square"/>
@@ -68,7 +68,7 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
       <a href="https://github.com/Maelsousa/qlik-etl-ibama-especimes">
         <img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-ibama-especimes/main/img/01-visao-geral.jpg" width="100%" alt="Espécimes apreendidos IBAMA"/>
       </a>
-      <h3>🦜 Apreensões de Fauna e Flora (IBAMA)</h3>
+      <h3>Apreensões de Fauna e Flora (IBAMA)</h3>
       <p>ETL em camadas sobre <b>38 mil</b> registros abertos, limpeza de texto livre, reconciliação com a fonte e conclusões automáticas no painel.</p>
       <img src="https://img.shields.io/badge/Qlik%20Cloud-009848?style=flat-square&logo=qlik&logoColor=white"/>
       <img src="https://img.shields.io/badge/Dados%20abertos-0EA5E9?style=flat-square"/>
@@ -80,19 +80,19 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
       <a href="https://github.com/Maelsousa/powerbi-sales-dashboard">
         <img src="https://raw.githubusercontent.com/Maelsousa/powerbi-sales-dashboard/main/imagens/vendas.png" width="100%" alt="Dashboard de vendas Power BI"/>
       </a>
-      <h3>📊 Vendas & Clientes (Power BI)</h3>
+      <h3>Vendas & Clientes (Power BI)</h3>
       <p>Modelo estrela, medidas <b>DAX</b>, ticket médio, ativação e acompanhamento de KPIs comerciais.</p>
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
       <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
     </td>
     <td width="50%" valign="top">
-      <h3>🧮 Análises em SQL (PostgreSQL)</h3>
+      <h3>Análises em SQL (PostgreSQL)</h3>
       <table>
-        <tr><td>📊</td><td><a href="https://github.com/Maelsousa/sql-cohort-activation-analysis"><b>Cohort de ativação</b></a><br/><sub>Tempo até a 1ª compra por safra</sub></td></tr>
-        <tr><td>📉</td><td><a href="https://github.com/Maelsousa/sql-customer-inactivity-analysis"><b>Inatividade e churn</b></a><br/><sub>Clientes sem compra em 90 dias</sub></td></tr>
-        <tr><td>📈</td><td><a href="https://github.com/Maelsousa/sql-quarterly-growth-analysis"><b>Crescimento trimestral</b></a><br/><sub>Cadastros e ativações no tempo</sub></td></tr>
-        <tr><td>💰</td><td><a href="https://github.com/Maelsousa/sql-collections-analysis"><b>Inadimplência</b></a><br/><sub>Priorização de cobrança</sub></td></tr>
-        <tr><td>🗂️</td><td><a href="https://github.com/Maelsousa/sql-account-status-analysis"><b>Status de contas</b></a><br/><sub>Distribuição e percentuais</sub></td></tr>
+        <tr><td><a href="https://github.com/Maelsousa/sql-cohort-activation-analysis"><b>Cohort de ativação</b></a><br/><sub>Tempo até a 1ª compra por safra</sub></td></tr>
+        <tr><td><a href="https://github.com/Maelsousa/sql-customer-inactivity-analysis"><b>Inatividade e churn</b></a><br/><sub>Clientes sem compra em 90 dias</sub></td></tr>
+        <tr><td><a href="https://github.com/Maelsousa/sql-quarterly-growth-analysis"><b>Crescimento trimestral</b></a><br/><sub>Cadastros e ativações no tempo</sub></td></tr>
+        <tr><td><a href="https://github.com/Maelsousa/sql-collections-analysis"><b>Inadimplência</b></a><br/><sub>Priorização de cobrança</sub></td></tr>
+        <tr><td><a href="https://github.com/Maelsousa/sql-account-status-analysis"><b>Status de contas</b></a><br/><sub>Distribuição e percentuais</sub></td></tr>
       </table>
     </td>
   </tr>
@@ -102,7 +102,7 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
 
 ## 💡 Como eu trabalho
 
-| 🔎 Entender | 🏗️ Modelar | 📊 Visualizar | ✅ Validar |
+| 1. Entender | 2. Modelar | 3. Visualizar | 4. Validar |
 |:---:|:---:|:---:|:---:|
 | Pergunta de negócio e KPIs | ETL e modelo estrela | Dashboards objetivos | Reconciliação com a fonte |
 
@@ -110,7 +110,7 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
 
 <div align="center">
 
-### 📫 Vamos conversar?
+### Vamos conversar?
 
 <a href="https://www.linkedin.com/in/manoel-sousa-712a6b240/"><img src="https://img.shields.io/badge/LinkedIn-Manoel%20Sousa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
