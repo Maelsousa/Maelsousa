@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/manoel-sousa-712a6b240/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;<a href="https://github.com/Maelsousa?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Projetos-2DD4BF?style=for-the-badge&logo=github&logoColor=white"/></a>&nbsp;<img src="https://img.shields.io/badge/Status-Dispon%C3%ADvel%20para%20vagas-22C55E?style=for-the-badge"/>
+<a href="https://www.linkedin.com/in/manoel-sousa-712a6b240/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNMTkgM2EyIDIgMCAwIDEgMiAydjE0YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMnptLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMzIgMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTN6TTYuODggOC41NmExLjY4IDEuNjggMCAwIDAgMS42OC0xLjY4YzAtLjkzLS43NS0xLjY5LTEuNjgtMS42OWExLjY5IDEuNjkgMCAwIDAtMS42OSAxLjY5YzAgLjkzLjc2IDEuNjggMS42OSAxLjY4bTEuMzkgOS45NHYtOC4zN0g1LjV2OC4zN3oiLz48L3N2Zz4%3D&logoColor=white"/></a>&nbsp;<a href="https://github.com/Maelsousa?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Projetos-2DD4BF?style=for-the-badge&logo=github&logoColor=white"/></a>&nbsp;<img src="https://img.shields.io/badge/Status-Dispon%C3%ADvel%20para%20vagas-22C55E?style=for-the-badge"/>
 
 </div>
 
@@ -36,14 +36,14 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
 
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
+<img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
 <img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=for-the-badge&logo=qlik&logoColor=white"/>
 <img src="https://img.shields.io/badge/Qlik%20Cloud-009848?style=for-the-badge&logo=qlik&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/ETL-FF6F00?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNMjEuMTcgMy4yNXEuMzMgMCAuNTkuMjVxLjI0LjI0LjI0LjU4djE1Ljg0cTAgLjM0LS4yNC41OHEtLjI2LjI1LS41OS4yNUg3LjgzcS0uMzMgMC0uNTktLjI1cS0uMjQtLjI0LS4yNC0uNThWMTdIMi44M3EtLjMzIDAtLjU5LS4yNFEyIDE2LjUgMiAxNi4xN1Y3LjgzcTAtLjMzLjI0LS41OVEyLjUgNyAyLjgzIDdIN1Y0LjA4cTAtLjM0LjI0LS41OHEuMjYtLjI1LjU5LS4yNU03IDEzLjA2bDEuMTggMi4yMmgxLjc5TDggMTIuMDZsMS45My0zLjE3SDguMjJMNy4xMyAxMC45bC0uMDQuMDZsLS4wMy4wN3EtLjI2LS41My0uNTYtMS4wN3EtLjI1LS41My0uNTMtMS4wN0g0LjE2bDEuODkgMy4xOUw0IDE1LjI4aDEuNzhtOC4xIDQuMjJWMTdIOC4yNXYyLjVtNS42My0zLjc1di0zLjEySDEydjMuMTJtMS44OC00LjM3VjguMjVIMTJ2My4xM00xMy44OCA3VjQuNUg4LjI1VjdtMTIuNSAxMi41VjE3aC01LjYydjIuNW01LjYyLTMuNzV2LTMuMTJoLTUuNjJ2My4xMm01LjYyLTQuMzdWOC4yNWgtNS42MnYzLjEzTTIwLjc1IDdWNC41aC01LjYyVjdaIi8%2BPC9zdmc%2B&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
 </div>
@@ -82,8 +82,8 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
       </a>
       <h3>Vendas & Clientes (Power BI)</h3>
       <p>Modelo estrela, medidas <b>DAX</b>, ticket médio, ativação e acompanhamento de KPIs comerciais.</p>
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-      <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
+      <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
     </td>
     <td width="50%" valign="top">
       <h3>Análises em SQL (PostgreSQL)</h3>
@@ -112,7 +112,7 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
 
 ### Vamos conversar?
 
-<a href="https://www.linkedin.com/in/manoel-sousa-712a6b240/"><img src="https://img.shields.io/badge/LinkedIn-Manoel%20Sousa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/manoel-sousa-712a6b240/"><img src="https://img.shields.io/badge/LinkedIn-Manoel%20Sousa-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IndoaXRlIiBkPSJNMTkgM2EyIDIgMCAwIDEgMiAydjE0YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMnptLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMzIgMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTN6TTYuODggOC41NmExLjY4IDEuNjggMCAwIDAgMS42OC0xLjY4YzAtLjkzLS43NS0xLjY5LTEuNjgtMS42OWExLjY5IDEuNjkgMCAwIDAtMS42OSAxLjY5YzAgLjkzLjc2IDEuNjggMS42OSAxLjY4bTEuMzkgOS45NHYtOC4zN0g1LjV2OC4zN3oiLz48L3N2Zz4%3D&logoColor=white"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
 
