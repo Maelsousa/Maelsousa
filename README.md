@@ -1,103 +1,119 @@
-# 👋 Olá, eu sou Manoel Sousa
+<div align="center">
 
- **Data Analyst | SQL | Power BI | Qlik Sense | ETL | Data Modeling**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Manoel%20Sousa&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Business%20Intelligence&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
----
+<a href="https://github.com/Maelsousa">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=900&color=2DD4BF&center=true&vCenter=true&width=620&lines=Transformo+dados+em+decis%C3%B5es+de+neg%C3%B3cio;SQL+%E2%80%A2+Power+BI+%E2%80%A2+Qlik+Sense+%E2%80%A2+ETL;Modelagem+dimensional+e+KPIs+estrat%C3%A9gicos;Aberto+a+oportunidades+como+Data+Analyst+%2F+BI" alt="Typing SVG"/>
+</a>
 
-##  Sobre mim
+<br/><br/>
 
-Sou Analista de Dados com foco em transformar dados em insights estratégicos para negócios.
+<a href="https://www.linkedin.com/in/manoel-sousa-712a6b240/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;<a href="https://github.com/Maelsousa?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Projetos-2DD4BF?style=for-the-badge&logo=github&logoColor=white"/></a>&nbsp;<img src="https://img.shields.io/badge/Status-Dispon%C3%ADvel%20para%20vagas-22C55E?style=for-the-badge"/>
 
-Tenho experiência prática com SQL e ferramentas de BI, desenvolvendo análises voltadas para:
-
-* 📈 Crescimento e performance
-* 📊 Comportamento de clientes
-* 💰 Indicadores financeiros
-* 🔍 Tomada de decisão orientada por dados
-
-Atualmente busco oportunidades como **Data Analyst / BI**.
+</div>
 
 ---
 
-## ⭐ Projetos em Destaque
+## 👨‍💻 Sobre mim
 
-### ⛽ Preços de Combustíveis no Brasil: ETL incremental + Dashboard (Qlik Cloud)
+<img align="right" width="300" src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-precos-combustiveis-anp/main/img/01-visao-geral.jpg" alt="Dashboard em destaque"/>
 
-Pipeline com **1,2 milhão de preços** da ANP: carga **incremental** (FULL na 1ª carga, depois só o semestre atual), modelo estrela, padronização de CNPJ, tratamento de outliers e **validação independente em Python**.
-🔗 https://github.com/Maelsousa/qlik-etl-precos-combustiveis-anp
+Sou **Analista de Dados** com foco em transformar dados brutos em **insights que movem o negócio**.
 
-<a href="https://github.com/Maelsousa/qlik-etl-precos-combustiveis-anp"><img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-precos-combustiveis-anp/main/img/01-visao-geral.jpg" width="720" alt="Dashboard de preços de combustíveis"/></a>
+- 🏗️ Construo **pipelines ETL** (inclusive incrementais) e **modelos estrela**
+- 📊 Desenvolvo **dashboards** em **Qlik Cloud** e **Power BI** com KPIs claros
+- 🧮 Escrevo **SQL analítico** para cohort, churn, crescimento e inadimplência
+- ✅ Valido meus números contra a fonte antes de entregar
+- 🎯 Busco oportunidades como **Data Analyst / BI**
 
----
-
-### 🦜 Apreensão de Espécimes da Fauna e Flora: ETL + Dashboard (Qlik Cloud)
-
-ETL em camadas sobre dados abertos do **IBAMA** (38 mil registros): limpeza de textos livres, modelo estrela, reconciliação com a fonte e painel com conclusões automáticas.
-🔗 https://github.com/Maelsousa/qlik-etl-ibama-especimes
-
-<a href="https://github.com/Maelsousa/qlik-etl-ibama-especimes"><img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-ibama-especimes/main/img/01-visao-geral.jpg" width="720" alt="Dashboard de espécimes apreendidos"/></a>
+<br clear="right"/>
 
 ---
 
-### 📊 Cohort Activation Analysis
+## 🧰 Stack
 
-Análise de ativação de clientes por safra (cohort), identificando o tempo até a primeira compra.
-🔗 https://github.com/Maelsousa/sql-cohort-activation-analysis
+<div align="center">
 
----
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=for-the-badge&logo=qlik&logoColor=white"/>
+<img src="https://img.shields.io/badge/Qlik%20Cloud-009848?style=for-the-badge&logo=qlik&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/ETL-FF6F00?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
-### 📉 Customer Inactivity (Churn Analysis)
-
-Identificação de clientes inativos e cálculo de churn para apoiar estratégias de retenção.
-🔗 https://github.com/Maelsousa/sql-customer-inactivity-analysis
-
----
-
-### 📈 Quarterly Growth Analysis
-
-Análise da evolução de cadastros e ativações ao longo do tempo.
-🔗 https://github.com/Maelsousa/sql-quarterly-growth-analysis
-
----
-
-### 💰 Overdue Accounts (Collections Analysis)
-
-Análise de clientes em atraso para priorização de cobrança.
-🔗 https://github.com/Maelsousa/sql-collections-analysis
+</div>
 
 ---
 
-### 📊 Sales & Customer Dashboard (Power BI)
+## ⭐ Projetos em destaque
 
-Dashboard com métricas e KPIs de negócio.
-🔗 https://github.com/Maelsousa/powerbi-sales-dashboard
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Maelsousa/qlik-etl-precos-combustiveis-anp">
+        <img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-precos-combustiveis-anp/main/img/01-visao-geral.jpg" width="100%" alt="Preços de combustíveis"/>
+      </a>
+      <h3>⛽ Preços de Combustíveis no Brasil</h3>
+      <p>ETL <b>incremental</b> com <b>1,2 milhão</b> de preços da ANP, modelo estrela, tratamento de outliers e validação independente em Python.</p>
+      <img src="https://img.shields.io/badge/Qlik%20Cloud-009848?style=flat-square&logo=qlik&logoColor=white"/>
+      <img src="https://img.shields.io/badge/ETL%20incremental-FF6F00?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Maelsousa/qlik-etl-ibama-especimes">
+        <img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-ibama-especimes/main/img/01-visao-geral.jpg" width="100%" alt="Espécimes apreendidos IBAMA"/>
+      </a>
+      <h3>🦜 Apreensões de Fauna e Flora (IBAMA)</h3>
+      <p>ETL em camadas sobre <b>38 mil</b> registros abertos, limpeza de texto livre, reconciliação com a fonte e conclusões automáticas no painel.</p>
+      <img src="https://img.shields.io/badge/Qlik%20Cloud-009848?style=flat-square&logo=qlik&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Dados%20abertos-0EA5E9?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Maelsousa/powerbi-sales-dashboard">
+        <img src="https://raw.githubusercontent.com/Maelsousa/powerbi-sales-dashboard/main/imagens/vendas.png" width="100%" alt="Dashboard de vendas Power BI"/>
+      </a>
+      <h3>📊 Vendas & Clientes (Power BI)</h3>
+      <p>Modelo estrela, medidas <b>DAX</b>, ticket médio, ativação e acompanhamento de KPIs comerciais.</p>
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+      <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧮 Análises em SQL (PostgreSQL)</h3>
+      <table>
+        <tr><td>📊</td><td><a href="https://github.com/Maelsousa/sql-cohort-activation-analysis"><b>Cohort de ativação</b></a><br/><sub>Tempo até a 1ª compra por safra</sub></td></tr>
+        <tr><td>📉</td><td><a href="https://github.com/Maelsousa/sql-customer-inactivity-analysis"><b>Inatividade e churn</b></a><br/><sub>Clientes sem compra em 90 dias</sub></td></tr>
+        <tr><td>📈</td><td><a href="https://github.com/Maelsousa/sql-quarterly-growth-analysis"><b>Crescimento trimestral</b></a><br/><sub>Cadastros e ativações no tempo</sub></td></tr>
+        <tr><td>💰</td><td><a href="https://github.com/Maelsousa/sql-collections-analysis"><b>Inadimplência</b></a><br/><sub>Priorização de cobrança</sub></td></tr>
+        <tr><td>🗂️</td><td><a href="https://github.com/Maelsousa/sql-account-status-analysis"><b>Status de contas</b></a><br/><sub>Distribuição e percentuais</sub></td></tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## 💡 Como eu trabalho
 
-<p>
-<img src="https://img.shields.io/badge/SQL-PostgreSQL-336791?logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PowerBI-Analysis-F2C811?logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Qlik-Sense-009845?logo=qlik&logoColor=white"/>
-<img src="https://img.shields.io/badge/ETL-Data%20Pipeline-FF6F00"/>
-<img src="https://img.shields.io/badge/Data%20Modeling-Star%20Schema-6A1B9A"/>
-</p>
+| 🔎 Entender | 🏗️ Modelar | 📊 Visualizar | ✅ Validar |
+|:---:|:---:|:---:|:---:|
+| Pergunta de negócio e KPIs | ETL e modelo estrela | Dashboards objetivos | Reconciliação com a fonte |
 
 ---
 
-## 📊 Competências
+<div align="center">
 
-* Análise de dados com foco em negócio
-* Construção de KPIs e métricas estratégicas
-* Identificação de padrões de comportamento
-* Desenvolvimento de dashboards
-* Manipulação e transformação de dados
+### 📫 Vamos conversar?
 
----
+<a href="https://www.linkedin.com/in/manoel-sousa-712a6b240/"><img src="https://img.shields.io/badge/LinkedIn-Manoel%20Sousa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
-## 📫 Contato
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
 
-🔗 LinkedIn: https://www.linkedin.com/in/manoel-sousa-712a6b240/
-
----
+</div>
