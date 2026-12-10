@@ -30,7 +30,7 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
 
 ---
 
-## 🧰 Stack
+##  Stack
 
 <div align="center">
 
