@@ -87,17 +87,6 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
       <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Maelsousa/powerbi-sales-dashboard">
-        <img src="https://raw.githubusercontent.com/Maelsousa/powerbi-sales-dashboard/main/imagens/vendas.png" width="100%" alt="Dashboard de vendas Power BI"/>
-      </a>
-      <h3>Vendas & Clientes (Power BI)</h3>
-      <p>Modelo estrela, medidas <b>DAX</b>, ticket médio, ativação e acompanhamento de KPIs comerciais.</p>
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
-      <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
       <h3>Análises em SQL (PostgreSQL)</h3>
       <table>
         <tr><td><a href="https://github.com/Maelsousa/sql-cohort-activation-analysis"><b>Cohort de ativação</b></a><br/><sub>Tempo até a 1ª compra por safra</sub></td></tr>
