@@ -55,6 +55,16 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Maelsousa/saude-fiscal-estados">
+        <img src="https://raw.githubusercontent.com/Maelsousa/saude-fiscal-estados/main/docs/imagens/01-visao-geral.jpg" width="100%" alt="Saúde fiscal dos estados"/>
+      </a>
+      <h3>Saúde Fiscal dos Estados (Power BI)</h3>
+      <p>Limites da <b>LRF</b> nas <b>27 UFs</b> com dados do Tesouro (API SICONFI): efeito tesoura, semáforo de risco e simulador de corte. Modelo e relatório gerados por código, com <b>testes automatizados</b>.</p>
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/Maelsousa/qlik-etl-precos-combustiveis-anp">
         <img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-precos-combustiveis-anp/main/img/01-visao-geral.jpg" width="100%" alt="Preços de combustíveis"/>
       </a>
@@ -64,6 +74,8 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
       <img src="https://img.shields.io/badge/ETL%20incremental-FF6F00?style=flat-square"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Maelsousa/qlik-etl-ibama-especimes">
         <img src="https://raw.githubusercontent.com/Maelsousa/qlik-etl-ibama-especimes/main/img/01-visao-geral.jpg" width="100%" alt="Espécimes apreendidos IBAMA"/>
@@ -74,8 +86,6 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
       <img src="https://img.shields.io/badge/Dados%20abertos-0EA5E9?style=flat-square"/>
       <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=flat-square"/>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Maelsousa/powerbi-sales-dashboard">
         <img src="https://raw.githubusercontent.com/Maelsousa/powerbi-sales-dashboard/main/imagens/vendas.png" width="100%" alt="Dashboard de vendas Power BI"/>
@@ -85,7 +95,9 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
       <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>Análises em SQL (PostgreSQL)</h3>
       <table>
         <tr><td><a href="https://github.com/Maelsousa/sql-cohort-activation-analysis"><b>Cohort de ativação</b></a><br/><sub>Tempo até a 1ª compra por safra</sub></td></tr>
