@@ -54,6 +54,20 @@ Sou **Analista de Dados** com foco em transformar dados brutos em **insights que
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Maelsousa/olist-sql-avancado">
+        <img src="https://raw.githubusercontent.com/Maelsousa/olist-sql-avancado/main/docs/painel/vendas.png" width="100%" alt="Painel de vendas da Olist no Power BI"/>
+      </a>
+      <h3><a href="https://github.com/Maelsousa/olist-sql-avancado">SQL Avançado com a Base da Olist (PostgreSQL + Power BI)</a></h3>
+      <p>Do CSV ao painel com <b>99 mil pedidos</b> de e-commerce: modelo estrela, <b>carga incremental</b>, 7 perguntas de negócio com window functions (retenção, ranking, média móvel), ganho de desempenho medido com índices e <b>85 testes automáticos</b> da carga ao painel.</p>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMyIgeT0iMTMiIHdpZHRoPSI0IiBoZWlnaHQ9IjgiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjguNSIgeT0iOCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIHJ4PSIxIiBmaWxsPSJibGFjayIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9ImJsYWNrIi8%2BPHJlY3QgeD0iMTkuNSIgeT0iMTAiIHdpZHRoPSIyIiBoZWlnaHQ9IjExIiByeD0iMSIgZmlsbD0iYmxhY2siIG9wYWNpdHk9Ii41Ii8%2BPC9zdmc%2B&logoColor=black"/>
+      <img src="https://img.shields.io/badge/ETL%20incremental-FF6F00?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Maelsousa/saude-fiscal-estados">
         <img src="https://raw.githubusercontent.com/Maelsousa/saude-fiscal-estados/main/docs/imagens/01-visao-geral.jpg" width="100%" alt="Saúde fiscal dos estados"/>
